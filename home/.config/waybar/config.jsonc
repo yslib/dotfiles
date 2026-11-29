@@ -172,6 +172,12 @@
   "custom/power": {
     "format": "⏻",
     "tooltip": false,
-    "on-click": "sh -c 'command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl notify 1 2500 rgb(ebcb8b) \"hyprshutdown not found\"'"
+    "menu": "on-click",
+    "menu-file": "$HOME/.config/waybar/power-menu.xml",
+    "menu-actions": {
+      "shutdown": "systemctl poweroff",
+      "reboot": "systemctl reboot",
+      "logout": "hyprshutdown"
+    }
   }
 }
