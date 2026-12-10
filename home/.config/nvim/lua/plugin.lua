@@ -52,6 +52,7 @@ local plugins = {
     github("kyazdani42/nvim-tree.lua"),
 
     -- Tool integrations
+    github("hat0uma/csvview.nvim"),
     github("MeanderingProgrammer/render-markdown.nvim"),
     github("kdheepak/lazygit.nvim"),
     github("sindrets/diffview.nvim"),
