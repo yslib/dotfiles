@@ -55,6 +55,7 @@ local plugins = {
     github("hat0uma/csvview.nvim"),
     github("MeanderingProgrammer/render-markdown.nvim"),
     github("kdheepak/lazygit.nvim"),
+    github("lewis6991/gitsigns.nvim"),
     github("sindrets/diffview.nvim"),
     github("nvim-pack/nvim-spectre"),
     github("numToStr/Comment.nvim"),

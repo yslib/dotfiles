@@ -14,7 +14,7 @@ platform = { os = "linux", distro = "arch" }
 terminal-tools        = { provider = "pacman", names = ["zsh", "tmux", "zoxide", "fzf", "fastfetch", "figlet"] }
 version-control-tools = { provider = "pacman", names = ["git", "lazygit", "git-delta"] }
 file-search-tools     = { provider = "pacman", names = ["ripgrep", "fd", "yazi", "dust"] }
-development-tools     = { provider = "pacman", names = ["cloc", "cmake", "just", "base-devel", "tree-sitter-cli"] }
+development-tools     = { provider = "pacman", names = ["cloc", "cmake", "just", "base-devel", "tree-sitter-cli", "github-cli"] }
 editors               = { provider = "pacman", names = ["neovim"] }
 language-runtimes     = { provider = "pacman", names = ["python", "nodejs", "npm", "rust"] }
 system-tools          = { provider = "pacman", names = ["btop", "xclip"] }
