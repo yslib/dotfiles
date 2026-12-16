@@ -16,7 +16,7 @@ version-control-tools = { provider = "pacman", names = ["git", "lazygit", "git-d
 file-search-tools     = { provider = "pacman", names = ["ripgrep", "fd", "yazi", "dust"] }
 development-tools     = { provider = "pacman", names = ["cloc", "cmake", "just", "base-devel", "tree-sitter-cli", "github-cli"] }
 editors               = { provider = "pacman", names = ["neovim"] }
-language-runtimes     = { provider = "pacman", names = ["python", "nodejs", "npm", "rust"] }
+language-runtimes     = { provider = "pacman", names = ["python", "nodejs", "npm", "rust", "opam"] }
 system-tools          = { provider = "pacman", names = ["btop", "xclip"] }
 
 # Paru packages by purpose
@@ -105,7 +105,7 @@ version-control-tools = { provider = "brew", names = ["git", "lazygit", "git-del
 file-search-tools     = { provider = "brew", names = ["ripgrep", "fd", "yazi", "dust"] }
 development-tools     = { provider = "brew", names = ["cloc", "cmake", "just", "tree-sitter-cli"] }
 editors               = { provider = "brew", names = ["neovim"] }
-language-runtimes     = { provider = "brew", names = ["python", "node", "rust"] }
+language-runtimes     = { provider = "brew", names = ["python", "node", "rust", "opam"] }
 system-tools          = { provider = "brew", names = ["btop"] }
 lisp-tools            = { provider = "brew", names = ["sbcl", "roswell"] }
 
