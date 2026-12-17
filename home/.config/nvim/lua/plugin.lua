@@ -47,6 +47,7 @@ local plugins = {
 
     -- Terminals
     github("akinsho/toggleterm.nvim"),
+    github("yslib/kuai.nvim"),
 
     -- File explorer
     github("kyazdani42/nvim-tree.lua"),

@@ -65,6 +65,7 @@ set guifont=Hack\ Nerd\ Font:h16
 lua require('config')       -- global configuration
 lua require("utils")
 lua require('lspconfigcfg')
+lua vim.lsp.enable('kuai_ls')
 " lua require('nvimcmpcfg')
 lua require('blinkcmpcfg')
 lua require('masoncfg')

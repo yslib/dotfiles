@@ -54,6 +54,10 @@
       "rev": "ed7e9c6a118d92462c7d709c34a92682b60fa9f7",
       "src": "https://github.com/junegunn/gv.vim"
     },
+    "kuai.nvim": {
+      "rev": "1b0526382e4074ab664a10559a6633b01feb5949",
+      "src": "https://github.com/yslib/kuai.nvim"
+    },
     "lazygit.nvim": {
       "rev": "8557434b285217fd0e284da252638567cebb3240",
       "src": "https://github.com/kdheepak/lazygit.nvim"
