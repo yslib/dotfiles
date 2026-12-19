@@ -78,7 +78,7 @@ waybar          = { source = "${dot:real_config_dir}/home/.config/waybar", targe
 hyprshell       = { source = "${dot:real_config_dir}/home/.config/hyprshell", target = "${env:HOME}/.config/hyprshell" }
 swaync          = { source = "${dot:real_config_dir}/home/.config/swaync", target = "${env:HOME}/.config/swaync" }
 chrome-flags    = { source = "${dot:real_config_dir}/home/.config/chrome-flags.conf", target = "${env:HOME}/.config/chrome-flags.conf" }
-chatgpt-desktop = { source = "${dot:real_config_dir}/home/.local/share/applications/chatgpt.desktop", target = "${env:HOME}/.local/share/applications/chatgpt.desktop" }
+chatgpt-flags   = { source = "${dot:real_config_dir}/home/.config/chatgpt-flags.conf", target = "${env:HOME}/.config/chatgpt-flags.conf" }
 
 [targets.arch-linux.profiles.hyprland.actions.apply-private]
 exec = { program = "dot", args = ["apply", "--config", "${dot:real_config_dir}/dotfile-priv/.dot.toml", "--target", "arch-linux", "--profile", "hyprland"] }
