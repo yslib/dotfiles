@@ -2,6 +2,8 @@
 " =================  Lucida's Neovim configuration  ================
 " Minimum Neovim Version: 0.12
 "
+lua require('clipboardcfg')
+
 " Plugin installation is managed by Neovim's built-in vim.pack.
 lua require('plugin')
 

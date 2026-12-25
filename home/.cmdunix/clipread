@@ -1,0 +1,16 @@
+#!/bin/sh
+set -e
+
+# shellcheck source=clipboard.sh
+. "${0%/*}/clipboard.sh"
+
+case "$(clipboard_backend)" in
+    tmux)    exec tmux save-buffer - ;;
+    macos)   exec pbpaste ;;
+    wayland) exec wl-paste --no-newline ;;
+    x11)     exec xclip -selection clipboard -out ;;
+    osc52)
+        echo 'clipread: OSC 52 is write-only. Paste with your terminal or use tmux.' >&2
+        exit 1
+        ;;
+esac

@@ -17,7 +17,7 @@ file-search-tools     = { provider = "pacman", names = ["ripgrep", "fd", "yazi",
 development-tools     = { provider = "pacman", names = ["cloc", "cmake", "just", "base-devel", "tree-sitter-cli", "github-cli"] }
 editors               = { provider = "pacman", names = ["neovim"] }
 language-runtimes     = { provider = "pacman", names = ["python", "nodejs", "npm", "rust", "opam"] }
-system-tools          = { provider = "pacman", names = ["btop", "xclip"] }
+system-tools          = { provider = "pacman", names = ["btop", "xclip", "wl-clipboard"] }
 
 # Paru packages by purpose
 container-tools       = { provider = "paru", names = ["lazydocker"] }
@@ -49,6 +49,7 @@ zshenv          = { source = "${dot:real_config_dir}/home/.config/zsh/.zshenv", 
 tmux            = { source = "${dot:real_config_dir}/home/.tmux.conf", target = "${env:HOME}/.tmux.conf" }
 tmux-local      = { source = "${dot:real_config_dir}/home/.tmux.conf.local", target = "${env:HOME}/.tmux.conf.local" }
 alacritty       = { source = "${dot:real_config_dir}/home/.config/alacritty", target = "${env:HOME}/.config/alacritty" }
+commands        = { source = "${dot:real_config_dir}/home/.cmdunix", target = "${env:HOME}/.cmd" }
 scripts         = { source = "${dot:real_config_dir}/home/.scripts", target = "${env:HOME}/.scripts" }
 dot_config      = { source = "${dot:real_config_dir}/.dot.toml", target = "${env:HOME}/.config/dot/.dot.toml" }
 
@@ -66,7 +67,7 @@ input-tools   = { provider = "pacman", names = ["fcitx5-im", "fcitx5-chinese-add
 desktop-fonts = { provider = "pacman", names = ["noto-fonts-cjk", "noto-fonts-emoji"] }
 desktop-shell = { provider = "pacman", names = ["polkit-kde-agent", "swaync", "waybar", "hyprpaper", "nwg-displays"] }
 network-tools = { provider = "pacman", names = ["nm-connection-editor", "network-manager-applet", "modemmanager"] }
-wayland-tools = { provider = "pacman", names = ["grim", "slurp", "wl-clipboard"] }
+wayland-tools = { provider = "pacman", names = ["grim", "slurp"] }
 
 # Hyprland paru packages by purpose
 desktop-apps   = { provider = "paru", names = ["appimagelauncher", "google-chrome"] }
@@ -130,6 +131,7 @@ zshenv     = { source = "${dot:real_config_dir}/home/.config/zsh/.zshenv", targe
 tmux       = { source = "${dot:real_config_dir}/home/.tmux.conf", target = "${env:HOME}/.tmux.conf" }
 tmux-local = { source = "${dot:real_config_dir}/home/.tmux.conf.local", target = "${env:HOME}/.tmux.conf.local" }
 alacritty  = { source = "${dot:real_config_dir}/home/.config/alacritty", target = "${env:HOME}/.config/alacritty" }
+commands   = { source = "${dot:real_config_dir}/home/.cmdunix", target = "${env:HOME}/.cmd" }
 scripts    = { source = "${dot:real_config_dir}/home/.scripts", target = "${env:HOME}/.scripts" }
 dot_config = { source = "${dot:real_config_dir}/.dot.toml", target = "${env:HOME}/.config/dot/.dot.toml" }
 
@@ -179,6 +181,7 @@ lazygit            = { source = '${dot:real_config_dir}\home\.config\lazygit', t
 alacritty          = { source = '${dot:real_config_dir}\home\.config\alacritty', target = "${env:APPDATA}/alacritty" }
 gitconfig          = { source = '${dot:real_config_dir}\home\.gitconfig', target = "${env:USERPROFILE}/.gitconfig" }
 starship           = { source = '${dot:real_config_dir}\home\.config\starship.toml', target = "${env:USERPROFILE}/.config/starship.toml" }
+commands           = { source = '${dot:real_config_dir}\home\.cmdwin', target = "${env:USERPROFILE}/.cmd" }
 pwsh-profile         = { source = '${dot:real_config_dir}\windows\PowerShell\Profile.ps1', target = "${xdg:documents}/PowerShell/Profile.ps1" }
 pwsh-utility         = { source = '${dot:real_config_dir}\windows\PowerShell\dot-fzf.ps1', target = "${xdg:documents}/PowerShell/dot-fzf.ps1" }
 dot_config         = { source = '${dot:real_config_dir}\.dot.toml', target = "${env:APPDATA}/dot/.dot.toml" }
@@ -208,7 +211,7 @@ terminal-tools        = { provider = "apt", names = ["zsh", "tmux", "zoxide", "f
 development-tools     = { provider = "apt", names = ["cloc", "cmake", "just", "tree-sitter-cli"] }
 editors               = { provider = "apt", names = ["neovim"] }
 language-runtimes     = { provider = "apt", names = ["nodejs", "npm"] }        # python mananged by apt
-system-tools          = { provider = "apt", names = ["btop", "xclip"] }
+system-tools          = { provider = "apt", names = ["btop", "xclip", "wl-clipboard"] }
 
 [targets.ubuntu-base.providers.apt]
 probe   = { program = "apt", args = ["--version"] }
@@ -227,6 +230,7 @@ zshenv          = { source = "${dot:real_config_dir}/home/.config/zsh/.zshenv", 
 tmux            = { source = "${dot:real_config_dir}/home/.tmux.conf", target = "${env:HOME}/.tmux.conf" }
 tmux-local      = { source = "${dot:real_config_dir}/home/.tmux.conf.local", target = "${env:HOME}/.tmux.conf.local" }
 alacritty       = { source = "${dot:real_config_dir}/home/.config/alacritty", target = "${env:HOME}/.config/alacritty" }
+commands        = { source = "${dot:real_config_dir}/home/.cmdunix", target = "${env:HOME}/.cmd" }
 scripts         = { source = "${dot:real_config_dir}/home/.scripts", target = "${env:HOME}/.scripts" }
 dot_config      = { source = "${dot:real_config_dir}/.dot.toml", target = "${env:HOME}/.config/dot/.dot.toml" }
 

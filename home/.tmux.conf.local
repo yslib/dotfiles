@@ -392,7 +392,9 @@ tmux_conf_theme_clock_style="24"
 #   - disabled
 # on Linux, this requires xsel, xclip or wl-copy
 tmux_conf_copy_to_os_clipboard=false
+# Forward OSC 52 from nested SSH clients and from tmux load-buffer -w.
 set -s set-clipboard on
+set -as terminal-features ',alacritty*:clipboard'
 
 
 # -- urlscan -------------------------------------------------------------------

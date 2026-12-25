@@ -43,16 +43,6 @@ dap.listeners.after.event_exited["dapui_config"] = function()
     dapui.close()
 end
 
-
-function copy_to_clipboard(text)
-    vim.fn.setreg('+', text)
-    if os.getenv("TMUX") ~= nil then
-        -- running inside tmux, use tmux to set clipboard
-        local cmd = string.format("echo -n %s | tmux load-buffer -", text)
-        vim.fn.system(cmd)
-    end
-end
-
 -- dap keybinds
 vim.keymap.set('n', '<F6>', function() require('dap').continue() end)
 vim.keymap.set('n', '<Leader>dx', function() require('dap').close() end)
@@ -61,8 +51,7 @@ vim.keymap.set('n', '<F11>', function() require('dap').step_into() end)
 vim.keymap.set('n', '<F12>', function() require('dap').step_out() end)
 vim.keymap.set('n', '<F9>', function()
     require('dap').toggle_breakpoint()
-    copy_to_clipboard(
-        string.format("%s:%d", vim.fn.expand('%:p'), vim.fn.line('.')))
+    vim.fn.setreg('+', string.format("%s:%d", vim.fn.expand('%:p'), vim.fn.line('.')))
 end)
 vim.keymap.set('n', '<Leader>B', function() require('dap').set_breakpoint(); end)
 vim.keymap.set('n', '<Leader>lp',

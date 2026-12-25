@@ -1,0 +1,3 @@
+os:
+  copyToClipboardCmd: 'clipwrite -- {{text}}'
+  readFromClipboardCmd: 'clipread'

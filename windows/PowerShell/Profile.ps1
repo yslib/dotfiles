@@ -11,11 +11,9 @@ Set-PSReadLineOption -PredictionViewStyle ListView
 Set-PSReadLineOption -EditMode Emacs
 
 # ── User-local executables ───────────────────────────────────────
-$localBin = Join-Path $HOME ".local\bin"
+$userPaths = @((Join-Path $HOME ".cmd"), (Join-Path $HOME ".local\bin"))
 $pathEntries = $env:PATH -split [IO.Path]::PathSeparator
-if ($pathEntries -notcontains $localBin) {
-    $env:PATH = "$localBin$([IO.Path]::PathSeparator)$env:PATH"
-}
+$env:PATH = ($userPaths + @($pathEntries | Where-Object { $_ -notin $userPaths })) -join [IO.Path]::PathSeparator
 
 # ── Starship prompt ─────────────────────────────────────────────
 if (Get-Command starship -ErrorAction SilentlyContinue) {
@@ -27,6 +25,8 @@ $env:EDITOR = "nvim"
 
 # ── Aliases ─────────────────────────────────────────────────────
 Set-Alias -Name lg  -Value lazygit
+Set-Alias -Name clipwrite -Value Set-Clipboard
+function clipread { Get-Clipboard -Raw }
 
 # ── Zoxide (cd replacement) ─────────────────────────────────────
 if (Get-Command zoxide -ErrorAction SilentlyContinue) {

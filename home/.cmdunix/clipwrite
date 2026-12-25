@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+set -eo pipefail
+
+# shellcheck source=clipboard.sh
+source "${0%/*}/clipboard.sh"
+
+write_clipboard() {
+    case "$(clipboard_backend)" in
+        tmux)  exec tmux load-buffer -w - ;;
+        macos) exec pbcopy ;;
+        # The selection owner forks. Close both output pipes so lazygit can return.
+        wayland) exec wl-copy --type text/plain >/dev/null 2>&1 ;;
+        x11)     exec xclip -selection clipboard -in >/dev/null 2>&1 ;;
+        osc52)
+            # The caller may capture stdout. Send only to the controlling terminal.
+            data=$(base64 | tr -d '\r\n')
+            printf '\033]52;c;%s\007' "$data" > /dev/tty
+            ;;
+    esac
+}
+
+if [[ $# == 0 ]]; then
+    write_clipboard
+elif [[ $# == 2 && $1 == -- ]]; then
+    # Lazygit passes one literal argument, even for an empty string.
+    printf '%s' "$2" | write_clipboard
+elif [[ $# == 1 && $1 == --backend ]]; then
+    clipboard_backend
+else
+    echo 'Usage: clipwrite [--backend | -- TEXT]' >&2
+    exit 2
+fi
