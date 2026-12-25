@@ -10,7 +10,10 @@ local function python_send(term, payload, ctx)
     end, 100)
 end
 
-require("kuai").setup({ keymap = "<C-e>" })
+require("kuai").setup({
+    keymap = "<C-e>",
+    lsp = { auto_install = true },
+})
 
 require("plugins.repl").setup({
     keymap = "<C-e>",
