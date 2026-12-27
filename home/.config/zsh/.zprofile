@@ -6,4 +6,4 @@ elif [[ -x /home/linuxbrew/.linuxbrew/bin/brew ]]; then
 fi
 
 # brew shellenv and macOS path_helper may reorder PATH during login.
-path=("$HOME/.cmd" "$HOME/.scripts" "$HOME/.local/bin" "$HOME/.cargo/bin" $path)
+path=("$HOME/.cmd" "$HOME/.local/bin" "$HOME/.cargo/bin" $path)

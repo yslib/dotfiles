@@ -50,7 +50,6 @@ tmux            = { source = "${dot:real_config_dir}/home/.tmux.conf", target = 
 tmux-local      = { source = "${dot:real_config_dir}/home/.tmux.conf.local", target = "${env:HOME}/.tmux.conf.local" }
 alacritty       = { source = "${dot:real_config_dir}/home/.config/alacritty", target = "${env:HOME}/.config/alacritty" }
 commands        = { source = "${dot:real_config_dir}/home/.cmdunix", target = "${env:HOME}/.cmd" }
-scripts         = { source = "${dot:real_config_dir}/home/.scripts", target = "${env:HOME}/.scripts" }
 dot_config      = { source = "${dot:real_config_dir}/.dot.toml", target = "${env:HOME}/.config/dot/.dot.toml" }
 
 [targets.arch-linux.actions.setup-oh-my-zsh]
@@ -132,7 +131,6 @@ tmux       = { source = "${dot:real_config_dir}/home/.tmux.conf", target = "${en
 tmux-local = { source = "${dot:real_config_dir}/home/.tmux.conf.local", target = "${env:HOME}/.tmux.conf.local" }
 alacritty  = { source = "${dot:real_config_dir}/home/.config/alacritty", target = "${env:HOME}/.config/alacritty" }
 commands   = { source = "${dot:real_config_dir}/home/.cmdunix", target = "${env:HOME}/.cmd" }
-scripts    = { source = "${dot:real_config_dir}/home/.scripts", target = "${env:HOME}/.scripts" }
 dot_config = { source = "${dot:real_config_dir}/.dot.toml", target = "${env:HOME}/.config/dot/.dot.toml" }
 
 [targets.macos.actions.setup-oh-my-zsh]
@@ -231,7 +229,6 @@ tmux            = { source = "${dot:real_config_dir}/home/.tmux.conf", target = 
 tmux-local      = { source = "${dot:real_config_dir}/home/.tmux.conf.local", target = "${env:HOME}/.tmux.conf.local" }
 alacritty       = { source = "${dot:real_config_dir}/home/.config/alacritty", target = "${env:HOME}/.config/alacritty" }
 commands        = { source = "${dot:real_config_dir}/home/.cmdunix", target = "${env:HOME}/.cmd" }
-scripts         = { source = "${dot:real_config_dir}/home/.scripts", target = "${env:HOME}/.scripts" }
 dot_config      = { source = "${dot:real_config_dir}/.dot.toml", target = "${env:HOME}/.config/dot/.dot.toml" }
 
 [targets.ubuntu-base.actions.apply-private]

@@ -17,14 +17,6 @@ plugins=(git zoxide zsh-autosuggestions zsh-syntax-highlighting)
 source "$ZSH/oh-my-zsh.sh"
 [[ -r $HOME/.p10k.zsh ]] && source "$HOME/.p10k.zsh"
 
-for dotfiles_script in \
-  "$HOME/.scripts/fzf-git" \
-  "$HOME/.scripts/dot-fzf.zsh"
-do
-  [[ -r $dotfiles_script ]] && source "$dotfiles_script"
-done
-unset dotfiles_script
-
 alias nv="nvim ."
 alias lg="lazygit"
 

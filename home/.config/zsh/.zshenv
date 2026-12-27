@@ -4,7 +4,6 @@ export ZDOTDIR="$HOME/.config/zsh"
 typeset -gU path PATH
 path=(
   "$HOME/.cmd"
-  "$HOME/.scripts"
   "$HOME/.local/bin"
   "$HOME/.cargo/bin"
   $path
