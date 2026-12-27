@@ -180,8 +180,7 @@ alacritty          = { source = '${dot:real_config_dir}\home\.config\alacritty',
 gitconfig          = { source = '${dot:real_config_dir}\home\.gitconfig', target = "${env:USERPROFILE}/.gitconfig" }
 starship           = { source = '${dot:real_config_dir}\home\.config\starship.toml', target = "${env:USERPROFILE}/.config/starship.toml" }
 commands           = { source = '${dot:real_config_dir}\home\.cmdwin', target = "${env:USERPROFILE}/.cmd" }
-pwsh-profile         = { source = '${dot:real_config_dir}\windows\PowerShell\Profile.ps1', target = "${xdg:documents}/PowerShell/Profile.ps1" }
-pwsh-utility         = { source = '${dot:real_config_dir}\windows\PowerShell\dot-fzf.ps1', target = "${xdg:documents}/PowerShell/dot-fzf.ps1" }
+pwsh-profile       = { source = '${dot:real_config_dir}\windows\PowerShell\Profile.ps1', target = "${xdg:documents}/PowerShell/Profile.ps1" }
 dot_config         = { source = '${dot:real_config_dir}\.dot.toml', target = "${env:APPDATA}/dot/.dot.toml" }
 
 # Only reconcile variants whose application-owned parent exists.
