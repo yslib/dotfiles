@@ -49,3 +49,49 @@
 .client:hover {
     background: rgba(67, 76, 94, 0.82);
 }
+
+/* Only the switcher wraps its grid in a stack. */
+stack > flowbox.monitor {
+    background: rgba(30, 36, 48, 0.96);
+    border: 1px solid rgba(183, 202, 226, 0.24);
+    border-radius: 13px;
+    padding: 6px;
+}
+
+/* Hyprshell 4.10 sizes buttons from their source monitor (up to 787 x 221
+   here). The paired margins give GTK a 920 x 240 allocation in a 230 x 120
+   cell. Scale the hit area to that cell, then undo the scale for its content. */
+stack > flowbox.monitor > flowboxchild {
+    margin: -60px -345px;
+    padding: 4px;
+    transform: scale(0.25, 0.5);
+}
+
+flowboxchild > button.client {
+    min-width: 204px;
+    min-height: 106px;
+    margin: 60px 345px;
+    transform: scale(4, 2);
+    padding: 2px 8px;
+    font-size: 14px;
+    outline: none;
+    border: 1px solid rgba(216, 226, 243, 0.09);
+    background: #343d4e;
+    box-shadow: none;
+}
+
+flowboxchild > button.client .client-image {
+    /* Reserve half the height of the largest icon (118px on DP-1). */
+    margin: -29px 0;
+    transform: scale(0.5);
+}
+
+flowboxchild > button.client:hover {
+    background: #414e62;
+}
+
+flowboxchild > button.client.active {
+    background: #36566b;
+    border-color: #94deec;
+    box-shadow: inset 0 0 0 1px #94deec;
+}
