@@ -62,7 +62,7 @@ exec = { program = "dot", args = ["apply", "--config", "${dot:real_config_dir}/d
 [targets.arch-linux.profiles.hyprland.packages]
 
 # Hyprland pacman packages by purpose
-input-tools   = { provider = "pacman", names = ["fcitx5-im", "fcitx5-chinese-addons", "fcitx5-pinyin-zhwiki", "keyd"] }
+input-tools   = { provider = "pacman", names = ["fcitx5-im", "fcitx5-chinese-addons", "fcitx5-pinyin-zhwiki"] }
 desktop-fonts = { provider = "pacman", names = ["noto-fonts-cjk", "noto-fonts-emoji"] }
 desktop-shell = { provider = "pacman", names = ["polkit-kde-agent", "swaync", "waybar", "hyprpaper", "nwg-displays"] }
 network-tools = { provider = "pacman", names = ["nm-connection-editor", "network-manager-applet", "modemmanager"] }
